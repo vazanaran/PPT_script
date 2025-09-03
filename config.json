@@ -1,0 +1,22 @@
+{
+  "1": {
+    "title": "My first slider",
+    "sub-title": "I have free text to fill for my first slider",
+    "images": ["1.png", "2.png"]
+  },
+  "2": {
+    "title": "My second slider",
+    "sub-title": "I have free text to fill for my second slider",
+    "images": ["3.png"]
+  },
+  "3": {
+    "title": "My second slider",
+    "sub-title": "I have free text to fill for my second slider",
+    "images": ["4.png"]
+  },
+  "4": {
+    "title": "My second slider",
+    "sub-title": "I have free text to fill for my second slider",
+    "images": ["5.png"]
+  }
+}
